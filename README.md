@@ -62,6 +62,7 @@ Setelah Fine-Tuning
 Hasil Evaluasi Latih, Validasi dan Uji secara keseluruhan
 
 | Train   | 87.09%          |
+| ------- |---------------- |
 | Val     | 86.36%          |
 | Test    | 85.50%          |
 ---
