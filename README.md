@@ -1,5 +1,4 @@
 # Computer Vision Sea Animal
----
 
 Keanekaragaman binatang laut dibawah air menghadirkan kekaguman tersendiri. Proyek ini dibuat untuk mengenalkan mesin dengan binatang laut yang berada didalam air. Projek ini dapat digunakan untuk menginisialisasi jenis nama binatang air yang diberikan.
 ---
