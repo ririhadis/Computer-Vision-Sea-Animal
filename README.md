@@ -44,7 +44,20 @@ with a total of 73 unique shape variations and RGB *(Red, Green, Blue)* color ch
 
 ---
 ### Model Approach & Architecture
-This project uses the `EfficientNetB0` model architecture because it is the lightest EfficientNet model for accurately classifying marine animal images blended with blue seawater. In addition, this model only requires low computation.
+This project uses the `EfficientNetB0` base model because it is the lightest EfficientNet model for identifying marine animal images blended with blue seawater. Besides that, this model only needs low computing power.
+
+This project's model uses several layers so it can predict 23 classes from the image dataset, namely:
+
+| Part | Setting | Role |
+| :--- | :--- | :--- |
+| `base_model_eff` | EfficientNet | Looks at the image and finds its important features |
+| `Conv2D` | `64`, `(3, 3)`, `padding='same'`, `relu` | Filters those image features again inside a small `3×3` box so specific patterns in the dataset become clearer |
+| `BatchNormalization` | Default | Keeps the processed numbers steady so the model learns faster and more neatly |
+| `GlobalAveragePooling2D` | Default | Summarizes all those image features so they are simpler and lighter to calculate |
+| `Dense` | `256`, `activation='relu'` | Connects those features with a larger capacity to recognize category patterns |
+| `BatchNormalization` | Default | Steadies the combined numbers again before moving to the final guess |
+| `Dropout` | `0.4` | Intentionally turns off 40% of the network at random during training so the model does not just memorize |
+| `Dense` | `n`, `activation='softmax'` | Gives the final guess as percentage chances for each of the `n` image categories |
 
 ---
 ### Evaluation Results
@@ -121,7 +134,19 @@ dengan total unique shapes sebanyak 73 variasi dengan kanal warna RGB *(Red, Gre
 6. melakukan image data generator untuk menghasilkan variasi gambar baru secara otomatis untuk setiap folder latih, validasi dan uji.
 ---
 ### Pendekatan & Arsitektur Model
-Projek ini menggunakan arsitektur model `EfficientNetB0` karena model ini merupakan model EfficientNet yang paling ringan untuk mengakurasi gambar binatang laut yang bercampur dengan warna air laut yang biru. Selain itu model ini hanya membuthkan komputasi yang rendah.  
+Projek ini menggunakan base model `EfficientNetB0` karena model ini merupakan model EfficientNet yang paling ringan untuk mengakurasi gambar binatang laut yang bercampur dengan warna air laut yang biru. Selain itu model ini hanya membuthkan komputasi yang rendah.  
+
+Model projek ini menggunakan lapisan agar bisa menebak 23 kelas dari dataset gambar, yaitu:
+| Bagian | Pengaturan | Tugasnya |
+| :--- | :--- | :--- |
+| `base_model_eff` | EfficientNet | Melihat gambar dan mencari ciri-ciri pentingnya |
+| `Conv2D` | `64`, `(3, 3)`, `padding='same'`, `relu` | Menyaring ulang ciri gambar tadi dalam kotak kecil `3×3` supaya pola khusus dataset makin jelas |
+| `BatchNormalization` | Bawaan | Menjaga angka hasil olahan tetap stabil supaya model lebih cepat dan rapi saat belajar |
+| `GlobalAveragePooling2D` | Bawaan | Meringkas semua ciri gambar tadi supaya lebih simpel dan ringan dihitung |
+| `Dense` | `256`, `activation='relu'` | Menghubungkan ciri-ciri tadi dengan kapasitas lebih besar untuk mengenali pola kategori |
+| `BatchNormalization` | Bawaan | Menstabilkan lagi angka hasil gabungan sebelum masuk ke tahap tebakan akhir |
+| `Dropout` | `0.4` | Sengaja mematikan 40% jaringan secara acak saat latihan supaya model tidak sekadar menghafal |
+| `Dense` | `n`, `activation='softmax'` | Mengeluarkan tebakan akhir berupa peluang persentase untuk masing-masing dari `n` kategori gambar |
 
 ---
 ### Hasil Evaluasi
