@@ -1,14 +1,14 @@
 # Computer Vision Sea Animal
 ---
-Keanekaragaman binatang laut dibawah air menghadirkan kekaguman tersendiri. Proyek ini dibuat untuk mengenalkan mesin dengan binatang laut yang berada didalam air. Projek ini dapat digunakan untuk menginisialisasi jenis nama binatang air yang diberikan.
+### Keanekaragaman binatang laut dibawah air menghadirkan kekaguman tersendiri. Proyek ini dibuat untuk mengenalkan mesin dengan binatang laut yang berada didalam air. Projek ini dapat digunakan untuk menginisialisasi jenis nama binatang air yang diberikan.
 ---
 ### Data Set & Tahap Persiapan Data
-** Data Set ** yang digunakan berasal dari website Kaggle https://www.kaggle.com/datasets/vencerlanz09/sea-animals-image-dataste .
+**Data Set** yang digunakan berasal dari website Kaggle https://www.kaggle.com/datasets/vencerlanz09/sea-animals-image-dataste .
 
 Dataset pada projek ini menggunakan dataset gambar dengan total 13711 gambar dan 23 kelas. Berikut rincian kelas pada dataset:
 | Kategori             | Jumlah Gambar |
 |----------------------|-------------- |
-| Clams                | 497	       |
+| Clams                | 497  	       |
 | Corals               | 500           |
 | Crabs                | 499           |
 | Dolphin              | 782           |
@@ -34,7 +34,7 @@ Dataset pada projek ini menggunakan dataset gambar dengan total 13711 gambar dan
 
 dengan total unique shapes sebanyak 73 variasi dengan kanal warna RGB *(Red, Green, Blue)*
 
-** Tahap Persiapan Data ** dilakukan untuk menyiapkan data gambar bisa di proses menggunakan model yang sesuai. Berikut tahapan persiapan data yang dilakukan:
+**Tahap Persiapan Data** dilakukan untuk menyiapkan data gambar bisa di proses menggunakan model yang sesuai. Berikut tahapan persiapan data yang dilakukan:
 1. mengunduh file gambar dari website
 2. mengubah nama file sesuai dengan folder disertai dengan urutan gambar
 3. membagi data menjadi gambar latih, validasi dan uji dengan porsi 80% gambar latih, 10% data validasi dan 10% data uji
