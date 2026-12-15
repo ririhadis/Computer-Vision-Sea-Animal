@@ -1,4 +1,5 @@
 # Computer Vision Sea Animal
+
 English Version
 ---
 The diversity of marine animals underwater brings its own sense of wonder. This project was created to introduce machines to marine animals underwater. This project can be used to identify the name of the given aquatic animal type.
@@ -75,7 +76,9 @@ Quick installation step:
 ---
 Versi Indonesia
 ---
+
 Keanekaragaman binatang laut dibawah air menghadirkan kekaguman tersendiri. Proyek ini dibuat untuk mengenalkan mesin dengan binatang laut yang berada didalam air. Projek ini dapat digunakan untuk menginisialisasi jenis nama binatang air yang diberikan.
+
 ---
 ### Data Set & Tahap Persiapan Data
 **Data Set** yang digunakan berasal dari website Kaggle https://www.kaggle.com/datasets/vencerlanz09/sea-animals-image-dataste .
