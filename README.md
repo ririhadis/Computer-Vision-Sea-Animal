@@ -71,6 +71,7 @@ Overall Training, Validation, and Test Evaluation Results
 Quick installation step:
 
 `pip install -r requirements.txt`
+
 ---
 Versi Indonesia
 ---
