@@ -3,7 +3,7 @@
 English Version
 ---
 The diversity of marine animals underwater brings its own sense of wonder. This project was created to introduce machines to marine animals underwater. This project can be used to identify the name of the given aquatic animal type.
-
+---
 **DataSet**
 The dataset in this project uses an image dataset with a total of 13,711 images across 23 classes. Here is the class breakdown in the dataset:
 
